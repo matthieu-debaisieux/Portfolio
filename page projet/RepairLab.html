@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RepairLab</title>
+    <link rel="stylesheet" href="../styles/style.css"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png">
+    <link rel="manifest" href="../favicon/site.webmanifest">
+</head>
+<body>
+    <header>
+        <!--============================Navbar================================-->
+        <nav>
+            <div class="navbar shadow-sm">
+            <div class="navbar-start">
+                <div class="dropdown">
+                <div tabindex="0" role="button" class="btn lg:hidden Drop">
+                    <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M4 6h16M4 12h8m-8 6h16"
+                    />
+                    </svg>
+                </div>
+                <ul
+                    tabindex="-1"
+                    class="menu menu-sm dropdown-content z-1 mt-3 w-52 p-2 shadow"
+                >
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="../présentation.html">Présentation</a></li>
+                    <li><a href="../réalisation.html">Réalisation</a></li>
+                    <li><a href="../stage.html">Stages</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                    <li>
+                    <a>Professionelle</a>
+                    <ul class="p-2">
+                        <li><a href="../veille-technologique.html">Veille technologique</a></li>
+                        <li><a href="../tableau-de-synthèse.html">Tableau de synthèse</a></li>
+                    </ul>
+                    </li>
+                </ul>
+                </div>
+                <a class="text-xl profil" href="../index.html"
+                >Debaisieux Matthieu</a
+                >
+            </div>
+            <div class="navbar-end hidden lg:flex">
+                <ul class="menu menu-horizontal px-1">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="../présentation.html">Présentation</a></li>
+                <li><a href="../réalisation.html">Réalisation</a></li>
+                <li><a href="../stage.html">Stages</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+                <li>
+                    <details>
+                    <summary>Professionelle</summary>
+                    <ul class="p-2 w-40 z-1 Pro">
+                        <li><a href="../veille-technologique.html">Veille technologique</a></li>
+                        <li><a href="../tableau-de-synthèse.html">Tableau de synthèse</a></li>
+                    </ul>
+                    </details>
+                </li>
+                </ul>
+            </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--============================Contenu du projet================================-->
+    <main class="pt-28 pb-20 px-5 md:px-10 lg:px-24 text-white max-w-6xl mx-auto">
+
+        <!-- HERO : Titre + petite phrase d'accroche -->
+        <section class="mb-16">
+            <p class="text-sm uppercase tracking-widest text-blue-400 mb-2 font-mono">Projet Web — 2026</p>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">RepairLab</h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-2xl">
+                Une application web de gestion d'atelier partagé (FabLab) : catalogue d'équipements, réservations, suivi des pannes et interventions techniques.
+            </p>
+        </section>
+
+        <!-- Carte "terminal" : infos rapides / stack technique -->
+        <section class="mb-16">
+            <div class="rounded-lg overflow-hidden border border-slate-700 bg-[#0d1424] shadow-lg max-w-3xl">
+                <div class="flex items-center gap-2 px-4 py-3 bg-[#1a2540] border-b border-slate-700">
+                    <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+                    <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                    <span class="ml-3 text-xs text-slate-400 font-mono">projet.info</span>
+                </div>
+                <div class="p-5 font-mono text-sm leading-relaxed overflow-x-auto">
+                    <p><span class="text-blue-400">const</span> <span class="text-slate-200">stack</span> = [<span class="text-green-400">"PHP 8"</span>, <span class="text-green-400">"Slim 4"</span>, <span class="text-green-400">"Medoo"</span>, <span class="text-green-400">"MySQL"</span>, <span class="text-green-400">"HTML"</span>, <span class="text-green-400">"CSS"</span>];</p>
+                    <p><span class="text-blue-400">const</span> <span class="text-slate-200">role</span> = <span class="text-green-400">"Développeur full-stack (projet individuel)"</span>;</p>
+                    <p><span class="text-blue-400">const</span> <span class="text-slate-200">duree</span> = <span class="text-green-400">"3 semaines"</span>;</p>
+                    <p><span class="text-blue-400">const</span> <span class="text-slate-200">contexte</span> = <span class="text-green-400">"Projet scolaire — BTS SIO SLAM"</span>;</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Description longue du projet -->
+        <section class="mb-16 max-w-3xl">
+            <h2 class="text-4xl font-bold mb-6">Le projet</h2>
+            <div class="mb-6">
+                <h3 class="text-xl font-semibold mb-4 border-l-4 border-blue-600 pl-3">RepairLab — La Fabrique Commune</h3>
+                <p class="text-slate-300 leading-relaxed">
+                    Le FabLab associatif « La Fabrique Commune » met à disposition de ses adhérents des imprimantes 3D, une découpeuse,
+                    des postes de soudure, des PC et des outils partagés. La direction souhaitait un outil simple, pas un ERP,
+                    pour référencer les machines, réserver des créneaux, organiser la maintenance et rendre la disponibilité fiable.
+                    Le projet a démarré lors d'une semaine intensive (du 23 au 27 novembre 2026) et a été rendu le 11 décembre 2026.
+                </p>
+            </div>
+            <div class="mb-6">
+                <h3 class="text-xl font-semibold mb-4 border-l-4 border-blue-600 pl-3">Le problème résolu</h3>
+                <p class="text-slate-300 leading-relaxed">
+                    La promesse du produit : « Une machine en panne ou déjà réservée ne peut pas être utilisée par erreur. »
+                    L'application gère quatre profils (visiteur, adhérent, technicien, administrateur) et applique des règles métier strictes,
+                    vérifiées côté serveur : créneaux prioritaires réservés aux ateliers encadrés, blocage des réservations lorsqu'une panne
+                    bloquante est déclarée, et cycle de vie des incidents tracé (ouvert → en cours → résolu → clôturé).
+                </p>
+            </div>
+            <div class="mb-6">
+                <h3 class="text-xl font-semibold mb-4 border-l-4 border-blue-600 pl-3">Architecture</h3>
+                <p class="text-slate-300 leading-relaxed">
+                    Le back-end suit une architecture MVC en couches (contrôleurs, services, repositories) avec Slim 4 et Medoo.
+                    Les pages HTML et l'API JSON appellent les mêmes services : une règle métier donne le même résultat dans les deux canaux.
+                    La base MySQL s'appuie sur une procédure stockée, des triggers pour l'historique des incidents et des vues SQL.
+                </p>
+            </div>
+        </section>
+
+        <!-- Ce qui a été fait -->
+        <section class="mb-16 max-w-3xl">
+            <h2 class="text-2xl font-semibold mb-4 border-l-4 border-blue-600 pl-3">Ce que j'ai réalisé</h2>
+            <ul class="space-y-3 text-slate-300">
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Rédaction du cahier des charges, des cas d'usage et choix des règles métier.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Conception de la base de données (MCD / MLD avec Looping) et réalisation des maquettes.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Scripts SQL : schéma, jeu d'essai, procédure stockée de réservation, triggers d'historique et vues.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Développement du back-end PHP (Slim 4, Medoo) et d'une API JSON documentée par un contrat d'API.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Développement du front-end : catalogue avec recherche et filtres, fiche équipement, espace personnel et tableau de bord technicien.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Sécurité : authentification par rôle (RBAC), protection CSRF, échappement XSS et requêtes préparées.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Tests automatisés et recette (173 tests au vert), documentation de déploiement, sauvegarde / restauration et rapport d'incident.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section liens -->
+        <section class="mb-16 max-w-3xl">
+            <h2 class="text-2xl font-semibold mb-4 border-l-4 border-blue-600 pl-3">Liens</h2>
+            <ul class="space-y-3 text-slate-300">
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <a href="https://github.com/matthieu-debaisieux/Repairlab" class="text-blue-400 hover:underline" target="_blank">Lien vers le Github</a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Galerie d'images : déposer les captures dans ./images-projets/ avec ces noms (ou modifier les src) -->
+        <section>
+            <h2 class="text-2xl font-semibold mb-6 border-l-4 border-blue-600 pl-3">Aperçu du projet</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- Bloc image 1 -->
+                <figure class="flex flex-col gap-2">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg border border-slate-700 bg-[#101a30] shadow-lg select-none" data-pan>
+                        <img class="h-full w-full object-cover" src="./images-projets/catalogue-RepairLab.png" alt="Image 1 — Catalogue des équipements de RepairLab" loading="lazy" draggable="false">
+                    </div>
+                    <figcaption class="text-sm text-slate-400">Catalogue des équipements</figcaption>
+                </figure>
+
+                <!-- Bloc image 2 -->
+                <figure class="flex flex-col gap-2">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg border border-slate-700 bg-[#101a30] shadow-lg select-none" data-pan>
+                        <img class="h-full w-full object-cover" src="./images-projets/fiche-equipement-RepairLab.png" alt="Image 2 — Fiche d'un équipement avec réservation" loading="lazy" draggable="false">
+                    </div>
+                    <figcaption class="text-sm text-slate-400">Fiche d'un équipement et réservation</figcaption>
+                </figure>
+
+                <!-- Bloc image 3 -->
+                <figure class="flex flex-col gap-2">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg border border-slate-700 bg-[#101a30] shadow-lg select-none" data-pan>
+                        <img class="h-full w-full object-cover" src="./images-projets/dashboard-technicien-RepairLab.png" alt="Image 3 — Tableau de bord technicien" loading="lazy" draggable="false">
+                    </div>
+                    <figcaption class="text-sm text-slate-400">Tableau de bord technicien</figcaption>
+                </figure>
+
+                <!-- Bloc image 4 -->
+                <figure class="flex flex-col gap-2">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg border border-slate-700 bg-[#101a30] shadow-lg select-none" data-pan>
+                        <img class="h-full w-full object-cover" src="./images-projets/MCD-RepairLab.png" alt="Image 4 — MCD de la base de données RepairLab" loading="lazy" draggable="false">
+                    </div>
+                    <figcaption class="text-sm text-slate-400">MCD de la base de données</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!---------------- Le Footer --------------------->
+    <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10 items-center">
+        <aside>
+            <h5><a class="text-xl text-white p-1 border-color-none rounded-sm transition delay-150 duration-500 ease-[cubic-bezier(0.53,0.53,0.27,1.00)] hover:bg-[#5348d381] hover:shadow-xl" href="#">Debaisieux Matthieu</a></h5>
+            <p>Copyright © 2026</p>
+        </aside>
+        <aside class="flex flex-wrap flex-flow-row gap-4">
+            <a class="link link-hover" href="../index.html">Accueil</a>
+            <a class="link link-hover" href="../présentation.html">Présentation</a>
+            <a class="link link-hover" href="../réalisation.html">Réalisation</a>
+            <a class="link link-hover" href="../stage.html">Stages</a>
+            <a class="link link-hover" href="../contact.html">Contact</a>
+            <a class="link link-hover" href="../veille-technologique.html">Veille technologique</a>
+            <a class="link link-hover" href="../tableau-de-synthèse.html">Tableau de synthèse</a>
+        </aside>
+        <div class="social">
+            <h6 class="footer-title">Social</h6>
+            <div class="grid grid-flow-col gap-4">
+            <a href="https://github.com/matthieu-debaisieux" target="_blank">
+                <img src="../Images/svg/github-142-svgrepo-com.svg" alt="Logo de GitHub" class="w-6 h-6 invert" />
+            </a>
+            <a href="https://www.linkedin.com/in/matthieu-debaisieux-3a5041364/" target="_blank">
+                <img src="../Images/svg/linkedin-svgrepo-com.svg" alt="Logo de LinkedIn" class="w-6 h-6 invert"/>
+            </a>
+            </div>
+        </div>
+    </footer>
+    <!-- Fin du Footer -->
+    <script type="module" src="../src/main.js"></script>
+</body>
+</html>

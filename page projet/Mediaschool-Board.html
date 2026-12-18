@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mediaschool Board</title>
+    <link rel="stylesheet" href="../styles/style.css"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png">
+    <link rel="manifest" href="../favicon/site.webmanifest">
+</head>
+<body>
+    <header>
+        <!--============================Navbar================================-->
+        <nav>
+            <div class="navbar shadow-sm">
+            <div class="navbar-start">
+                <div class="dropdown">
+                <div tabindex="0" role="button" class="btn lg:hidden Drop">
+                    <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M4 6h16M4 12h8m-8 6h16"
+                    />
+                    </svg>
+                </div>
+                <ul
+                    tabindex="-1"
+                    class="menu menu-sm dropdown-content z-1 mt-3 w-52 p-2 shadow"
+                >
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="../présentation.html">Présentation</a></li>
+                    <li><a href="../réalisation.html">Réalisation</a></li>
+                    <li><a href="../stage.html">Stages</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                    <li>
+                    <a>Professionelle</a>
+                    <ul class="p-2">
+                        <li><a href="../veille-technologique.html">Veille technologique</a></li>
+                        <li><a href="../tableau-de-synthèse.html">Tableau de synthèse</a></li>
+                    </ul>
+                    </li>
+                </ul>
+                </div>
+                <a class="text-xl profil" href="../index.html"
+                >Debaisieux Matthieu</a
+                >
+            </div>
+            <div class="navbar-end hidden lg:flex">
+                <ul class="menu menu-horizontal px-1">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="../présentation.html">Présentation</a></li>
+                <li><a href="../réalisation.html">Réalisation</a></li>
+                <li><a href="../stage.html">Stages</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+                <li>
+                    <details>
+                    <summary>Professionelle</summary>
+                    <ul class="p-2 w-40 z-1 Pro">
+                        <li><a href="../veille-technologique.html">Veille technologique</a></li>
+                        <li><a href="../tableau-de-synthèse.html">Tableau de synthèse</a></li>
+                    </ul>
+                    </details>
+                </li>
+                </ul>
+            </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--============================Contenu du projet================================-->
+    <main class="pt-28 pb-20 px-5 md:px-10 lg:px-24 text-white max-w-6xl mx-auto">
+
+        <!-- HERO : Titre + petite phrase d'accroche -->
+        <section class="mb-16">
+            <p class="text-sm uppercase tracking-widest text-blue-400 mb-2 font-mono">Projet Web — 2026</p>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Mediaschool Board</h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-2xl">
+                Une application mobile de collecte des visites pour le salon Studyrama, avec un espace équipe pour consulter, filtrer et exporter les fiches.
+            </p>
+        </section>
+
+        <!-- Carte "terminal" : infos rapides / stack technique -->
+        <section class="mb-16">
+            <div class="rounded-lg overflow-hidden border border-slate-700 bg-[#0d1424] shadow-lg max-w-3xl">
+                <div class="flex items-center gap-2 px-4 py-3 bg-[#1a2540] border-b border-slate-700">
+                    <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+                    <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                    <span class="ml-3 text-xs text-slate-400 font-mono">projet.info</span>
+                </div>
+                <div class="p-5 font-mono text-sm leading-relaxed overflow-x-auto">
+                    <p><span class="text-blue-400">const</span> <span class="text-slate-200">stack</span> = [<span class="text-green-400">"HTML"</span>, <span class="text-green-400">"TailwindCSS"</span>, <span class="text-green-400">"daisyUI"</span>, <span class="text-green-400">"JavaScript"</span>, <span class="text-green-400">"Vite"</span>, <span class="text-green-400">"Slim"</span>, <span class="text-green-400">"PostgreSQL"</span>, <span class="text-green-400">"Docker"</span>];</p>
+                    <p><span class="text-blue-400">const</span> <span class="text-slate-200">role</span> = <span class="text-green-400">"Développeur Front-end"</span>;</p>
+                    <p><span class="text-blue-400">const</span> <span class="text-slate-200">duree</span> = <span class="text-green-400">"2 semaines"</span>;</p>
+                    <p><span class="text-blue-400">const</span> <span class="text-slate-200">contexte</span> = <span class="text-green-400">"Projet scolaire en équipe — BTS SIO"</span>;</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Description longue du projet -->
+        <section class="mb-16 max-w-3xl">
+            <h2 class="text-4xl font-bold mb-6">Le projet</h2>
+            <div class="mb-6">
+                <h3 class="text-xl font-semibold mb-4 border-l-4 border-blue-600 pl-3">Mediaschool Board by Iris Nice</h3>
+                <p class="text-slate-300 leading-relaxed">
+                    Mini-projet réalisé en équipe pour le salon Studyrama du 3 octobre 2026, avec une vraie échéance.
+                    Le visiteur scanne un QR code, renseigne son projet de formation (école visée, niveau, spécialité…)
+                    depuis son téléphone et reçoit une confirmation. L'équipe du salon consulte ensuite les fiches dans
+                    un espace protégé, compte les visites par école et par niveau, exporte le récapitulatif en CSV / PDF
+                    et peut l'envoyer par mail.
+                </p>
+            </div>
+            <div class="mb-6">
+                <h3 class="text-xl font-semibold mb-4 border-l-4 border-blue-600 pl-3">Le problème résolu</h3>
+                <p class="text-slate-300 leading-relaxed">
+                    Le salon a besoin d'un outil simple et fiable pour recueillir les visites sans perdre de saisies :
+                    un formulaire mobile rapide à remplir debout, avec une validation claire champ par champ,
+                    et un tableau de bord qui donne à l'équipe des chiffres identiques à l'écran et dans les exports.
+                </p>
+            </div>
+            <div class="mb-6">
+                <h3 class="text-xl font-semibold mb-4 border-l-4 border-blue-600 pl-3">Mon rôle : le Front-end</h3>
+                <p class="text-slate-300 leading-relaxed">
+                    J'étais en charge de la partie front-end : le formulaire public utilisé par les visiteurs et
+                    l'interface de l'espace administrateur, en lien avec l'équipe back-end via le contrat d'API.
+                </p>
+            </div>
+        </section>
+
+        <!-- Ce qui a été fait -->
+        <section class="mb-16 max-w-3xl">
+            <h2 class="text-2xl font-semibold mb-4 border-l-4 border-blue-600 pl-3">Ce que j'ai réalisé</h2>
+            <ul class="space-y-3 text-slate-300">
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Intégration et mise à jour du formulaire mobile avec TailwindCSS et daisyUI.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Validation des champs en JavaScript (regex, notamment pour les numéros de téléphone) et ajout d'un délai lors de la validation.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Réalisation de l'affichage de l'espace administrateur : page de connexion, cartes et tableau des inscrits.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Ajout de la suppression d'une fiche avec une modale de confirmation.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Possibilité pour l'administrateur de modifier la date et l'heure d'une fiche.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Correction des erreurs d'affichage de l'espace admin et du responsive à certaines largeurs d'écran.</span>
+                </li>
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <span>Relecture et fusion des Pull Requests de l'équipe sur GitHub.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section liens -->
+        <section class="mb-16 max-w-3xl">
+            <h2 class="text-2xl font-semibold mb-4 border-l-4 border-blue-600 pl-3">Liens</h2>
+            <ul class="space-y-3 text-slate-300">
+                <li class="flex gap-3">
+                    <span class="text-blue-400 font-bold">→</span>
+                    <a href="https://github.com/HaGotHem/Mediaschool-Board-By-Iris" class="text-blue-400 hover:underline" target="_blank">Lien vers le Github</a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Galerie d'images : déposer les captures dans ./images-projets/ avec ces noms (ou modifier les src) -->
+        <section>
+            <h2 class="text-2xl font-semibold mb-6 border-l-4 border-blue-600 pl-3">Aperçu du projet</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- Bloc image 1 -->
+                <figure class="flex flex-col gap-2">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg border border-slate-700 bg-[#101a30] shadow-lg select-none" data-pan>
+                        <img class="h-full w-full object-cover" src="./images-projets/formulaire-MediaschoolBoard.png" alt="Image 1 — Formulaire de visite sur mobile" loading="lazy" draggable="false">
+                    </div>
+                    <figcaption class="text-sm text-slate-400">Formulaire de visite</figcaption>
+                </figure>
+
+                <!-- Bloc image 2 -->
+                <figure class="flex flex-col gap-2">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg border border-slate-700 bg-[#101a30] shadow-lg select-none" data-pan>
+                        <img class="h-full w-full object-cover" src="./images-projets/connexion-MediaschoolBoard.png" alt="Image 2 — Page de connexion de l'espace équipe" loading="lazy" draggable="false">
+                    </div>
+                    <figcaption class="text-sm text-slate-400">Connexion à l'espace équipe</figcaption>
+                </figure>
+
+                <!-- Bloc image 3 -->
+                <figure class="flex flex-col gap-2">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg border border-slate-700 bg-[#101a30] shadow-lg select-none" data-pan>
+                        <img class="h-full w-full object-cover" src="./images-projets/dashboard-MediaschoolBoard.png" alt="Image 3 — Tableau de bord des inscrits" loading="lazy" draggable="false">
+                    </div>
+                    <figcaption class="text-sm text-slate-400">Tableau de bord des inscrits</figcaption>
+                </figure>
+
+                <!-- Bloc image 4 -->
+                <figure class="flex flex-col gap-2">
+                    <div class="relative aspect-[16/10] overflow-hidden rounded-lg border border-slate-700 bg-[#101a30] shadow-lg select-none" data-pan>
+                        <img class="h-full w-full object-cover" src="./images-projets/modal-suppression-MediaschoolBoard.png" alt="Image 4 — Modale de confirmation de suppression" loading="lazy" draggable="false">
+                    </div>
+                    <figcaption class="text-sm text-slate-400">Modale de confirmation de suppression</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!---------------- Le Footer --------------------->
+    <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10 items-center">
+        <aside>
+            <h5><a class="text-xl text-white p-1 border-color-none rounded-sm transition delay-150 duration-500 ease-[cubic-bezier(0.53,0.53,0.27,1.00)] hover:bg-[#5348d381] hover:shadow-xl" href="#">Debaisieux Matthieu</a></h5>
+            <p>Copyright © 2026</p>
+        </aside>
+        <aside class="flex flex-wrap flex-flow-row gap-4">
+            <a class="link link-hover" href="../index.html">Accueil</a>
+            <a class="link link-hover" href="../présentation.html">Présentation</a>
+            <a class="link link-hover" href="../réalisation.html">Réalisation</a>
+            <a class="link link-hover" href="../stage.html">Stages</a>
+            <a class="link link-hover" href="../contact.html">Contact</a>
+            <a class="link link-hover" href="../veille-technologique.html">Veille technologique</a>
+            <a class="link link-hover" href="../tableau-de-synthèse.html">Tableau de synthèse</a>
+        </aside>
+        <div class="social">
+            <h6 class="footer-title">Social</h6>
+            <div class="grid grid-flow-col gap-4">
+            <a href="https://github.com/matthieu-debaisieux" target="_blank">
+                <img src="../Images/svg/github-142-svgrepo-com.svg" alt="Logo de GitHub" class="w-6 h-6 invert" />
+            </a>
+            <a href="https://www.linkedin.com/in/matthieu-debaisieux-3a5041364/" target="_blank">
+                <img src="../Images/svg/linkedin-svgrepo-com.svg" alt="Logo de LinkedIn" class="w-6 h-6 invert"/>
+            </a>
+            </div>
+        </div>
+    </footer>
+    <!-- Fin du Footer -->
+    <script type="module" src="../src/main.js"></script>
+</body>
+</html>
